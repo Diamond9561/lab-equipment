@@ -1,0 +1,8 @@
+.work/
+.runtime/
+node_modules/
+frontend/dist/
+backend/target/
+*.log
+.env
+
